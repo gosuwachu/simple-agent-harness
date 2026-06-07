@@ -1,0 +1,20 @@
+[project]
+name = "simple-agent-harness"
+version = "0.1.0"
+description = "Simple agent harness with OpenRouter and pi-compatible tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.8.0",
+    "aiofiles>=23.2.0",
+    "typer>=0.12.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.typer]
+rich_help_panel = "Simple Agent Harness"
